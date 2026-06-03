@@ -1,0 +1,15 @@
+[
+    {
+        "dataset_name": "Steam API Dataset",
+        "total_records": 4988,
+        "duplicates_found": 0,
+        "null_values_per_column": {
+            "AppID": 0,
+            "Name": 0,
+            "IsFree": 0,
+            "PriceUSD": 0,
+            "MainGenre": 0
+        },
+        "quality_status": "PASSED"
+    }
+]

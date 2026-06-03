@@ -1,0 +1,52 @@
+2026-06-03 16:07:26,874 [INFO] ==== STEAM ETL - Semana 3: Load ====
+2026-06-03 16:07:26,889 [INFO] CSV lido: 4988 linhas, colunas: ['AppID', 'Name', 'IsFree', 'PriceUSD', 'MainGenre', 'PriceCategory']
+2026-06-03 16:07:26,902 [INFO] A criar schema...
+2026-06-03 16:07:26,902 [INFO]   Schema criado com sucesso
+2026-06-03 16:07:26,903 [INFO] A carregar dimensões...
+2026-06-03 16:07:26,921 [INFO]   dim_genre: 25 géneros carregados
+2026-06-03 16:07:26,922 [INFO]   dim_price_category: 4 categorias carregadas
+2026-06-03 16:07:26,922 [INFO] A carregar fact_games...
+2026-06-03 16:07:27,194 [INFO]   fact_games: 4988 registos carregados, 0 ignorados
+2026-06-03 16:07:27,195 [INFO] --- Validação pós-load ---------------------------
+2026-06-03 16:07:27,195 [INFO]   dim_genre: 25 registos
+2026-06-03 16:07:27,195 [INFO]   dim_price_category: 4 registos
+2026-06-03 16:07:27,196 [INFO]   fact_games: 4988 registos
+2026-06-03 16:07:27,196 [INFO]   Integridade genre_id: OK
+2026-06-03 16:07:27,196 [INFO]   Integridade category_id: OK
+2026-06-03 16:07:27,197 [INFO]   Preços: sem valores negativos
+2026-06-03 16:07:27,199 [WARNING]   AVISO: 3 nomes duplicados em fact_games
+2026-06-03 16:07:27,200 [INFO]   Resultado: PASS
+2026-06-03 16:07:27,200 [INFO] --- Resumo analítico ----------------------------
+2026-06-03 16:07:27,200 [INFO]   Distribuição por género:
+2026-06-03 16:07:27,203 [INFO]     Action          1877 jogos  avg_price=$8.2
+2026-06-03 16:07:27,203 [INFO]     Casual          992 jogos  avg_price=$5.23
+2026-06-03 16:07:27,203 [INFO]     Adventure       983 jogos  avg_price=$7.57
+2026-06-03 16:07:27,203 [INFO]     Indie           766 jogos  avg_price=$4.66
+2026-06-03 16:07:27,204 [INFO]     Simulation      104 jogos  avg_price=$12.79
+2026-06-03 16:07:27,204 [INFO]     RPG              59 jogos  avg_price=$11.92
+2026-06-03 16:07:27,204 [INFO]     Strategy         57 jogos  avg_price=$10.78
+2026-06-03 16:07:27,204 [INFO]     Free To Play     36 jogos  avg_price=$0.0
+2026-06-03 16:07:27,204 [INFO]     Utilities        17 jogos  avg_price=$7.93
+2026-06-03 16:07:27,204 [INFO]     Violent          17 jogos  avg_price=$4.93
+2026-06-03 16:07:27,204 [INFO]     Animation & Modeling  13 jogos  avg_price=$11.65
+2026-06-03 16:07:27,205 [INFO]     Racing           13 jogos  avg_price=$8.45
+2026-06-03 16:07:27,205 [INFO]     Education        11 jogos  avg_price=$21.9
+2026-06-03 16:07:27,205 [INFO]     Sports           10 jogos  avg_price=$27.09
+2026-06-03 16:07:27,205 [INFO]     Massively Multiplayer   9 jogos  avg_price=$4.22
+2026-06-03 16:07:27,205 [INFO]     Sexual Content    5 jogos  avg_price=$5.99
+2026-06-03 16:07:27,205 [INFO]     Audio Production   4 jogos  avg_price=$22.49
+2026-06-03 16:07:27,205 [INFO]     Design & Illustration   4 jogos  avg_price=$11.49
+2026-06-03 16:07:27,206 [INFO]     Early Access      3 jogos  avg_price=$4.66
+2026-06-03 16:07:27,206 [INFO]     Software Training   2 jogos  avg_price=$7.5
+2026-06-03 16:07:27,206 [INFO]     Video Production   2 jogos  avg_price=$7.5
+2026-06-03 16:07:27,206 [INFO]     Accounting        1 jogos  avg_price=$0.0
+2026-06-03 16:07:27,206 [INFO]     Gore              1 jogos  avg_price=$3.99
+2026-06-03 16:07:27,206 [INFO]     Nudity            1 jogos  avg_price=$0.99
+2026-06-03 16:07:27,206 [INFO]     Photo Editing     1 jogos  avg_price=$49.99
+2026-06-03 16:07:27,206 [INFO]   Distribuição por categoria de preço:
+2026-06-03 16:07:27,207 [INFO]     Budget (<$10)             2997 jogos
+2026-06-03 16:07:27,208 [INFO]     Free to Play              1046 jogos
+2026-06-03 16:07:27,208 [INFO]     Mid-Range ($10-$30)       853 jogos
+2026-06-03 16:07:27,208 [INFO]     Premium (>$30)             92 jogos
+2026-06-03 16:07:27,213 [INFO] Base de dados gravada em: C:\Users\danie\Documents\proyecto_extraccion\data\steam_analytics.db
+2026-06-03 16:07:27,213 [INFO] ==== Load concluido ====

@@ -33,8 +33,8 @@ def get_game_details(appid):
         print(f"Error al conectar con la API para ID {appid}: {e}")
         return None
 
-def run_extraction(limit=50):
-    """Procesa el dataset de mayor volumen y consulta la API [cite: 24, 28]"""
+def run_extraction(limit=5000):
+    """Procesa el dataset de mayor volumen y consulta la API"""
     # Lectura eficiente: cargamos solo lo necesario para la muestra
     df = pd.read_csv(os.path.join(RAW_DATA_PATH, "games.csv"), usecols=["AppID", "Name"])
     sample_ids = df.index[:limit].tolist()
@@ -59,4 +59,4 @@ def run_extraction(limit=50):
     print(f"Extracción completada. Datos guardados en {output_file}")
 
 if __name__ == "__main__":
-    run_extraction(limit=20) # Muestra inicial para validación
+    run_extraction(limit=5000) # Muestra inicial para validación
